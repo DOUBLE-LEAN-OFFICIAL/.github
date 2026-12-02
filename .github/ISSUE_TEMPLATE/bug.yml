@@ -1,0 +1,28 @@
+name: Báo lỗi (Bug)
+description: Báo lỗi phát hiện khi kiểm thử hoặc sử dụng
+labels: ["bug"]
+body:
+  - type: textarea
+    id: mo-ta
+    attributes:
+      label: Mô tả lỗi
+    validations:
+      required: true
+  - type: textarea
+    id: cac-buoc
+    attributes:
+      label: Các bước tái hiện
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: ket-qua
+    attributes:
+      label: Kết quả mong đợi và kết quả thực tế
+    validations:
+      required: true
+  - type: input
+    id: moi-truong
+    attributes:
+      label: Môi trường / phiên bản
+      placeholder: "Staging, v1.0.0, Chrome..."

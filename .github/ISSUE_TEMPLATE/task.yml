@@ -1,0 +1,21 @@
+name: Công việc (Task)
+description: Giao hoặc ghi nhận một đầu việc
+labels: ["task"]
+body:
+  - type: textarea
+    id: mo-ta
+    attributes:
+      label: Nội dung công việc
+    validations:
+      required: true
+  - type: textarea
+    id: tieu-chi
+    attributes:
+      label: Tiêu chí hoàn thành
+    validations:
+      required: true
+  - type: input
+    id: tai-lieu
+    attributes:
+      label: Tài liệu liên quan
+      placeholder: "Link FS, PRD, mockup..."
