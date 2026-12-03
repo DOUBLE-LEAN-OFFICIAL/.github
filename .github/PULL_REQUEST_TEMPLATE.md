@@ -2,7 +2,10 @@
 <!-- Mô tả ngắn gọn nội dung PR -->
 
 ## Vì sao thay đổi
-<!-- Liên kết thẻ trên Master Board / issue liên quan: Closes #... -->
+<!-- Ghi số thẻ liên quan:
+     - PR tài liệu: Refs #số   (không dùng Closes, vì sẽ đóng thẻ sớm)
+     - PR code: gắn thẻ ở mục Development bên phải
+     Thẻ nằm ở repo khác: Refs DOUBLE-LEAN-OFFICIAL/ten-repo#số -->
 
 ## Loại thay đổi
 - [ ] Tài liệu (docs)
